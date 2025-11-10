@@ -1,0 +1,32 @@
+[
+    {
+        "titolo": "Strategie",
+        "autore": "Robert Green",
+        "anno": 2012,
+        "copie_disponibili": 5
+    },
+    {
+        "titolo": "Mastery",
+        "autore": "Robert Green",
+        "anno": 2010,
+        "copie_disponibili": 5
+    },
+    {
+        "titolo": "Le leggi della Natura Umana",
+        "autore": "Robert Green",
+        "anno": 2011,
+        "copie_disponibili": 5
+    },
+    {
+        "titolo": "Vorrei Averlo Fatto",
+        "autore": "Bronnie Ware",
+        "anno": 2013,
+        "copie_disponibili": 5
+    },
+    {
+        "titolo": "L'arte della vittoria",
+        "autore": "Phil Knight",
+        "anno": 2013,
+        "copie_disponibili": 5
+    }
+]
